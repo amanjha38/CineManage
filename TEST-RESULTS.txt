@@ -1,0 +1,4 @@
+Build verification: all separate Java source files and SmokeTest compiled successfully using the OpenJDK 21 compiler API.
+Headless smoke tests: PASS (module definitions, money formatting, chart rendering, PDF creation).
+PDF structure: sample opened successfully with pdfinfo as a single A4 PDF.
+Not available in the test environment: Java 25, Windows PowerShell, interactive desktop, MySQL server and Connector/J. Live integration and Windows GUI/launcher behavior remain to be verified on the user's PC.
